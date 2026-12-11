@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5eddf">
+  <meta name="description" content="Портфолио Елены. Презентации, карточки для маркетплейсов, нейрофотосессии, иллюстрации, видео, открытки, дашборды и веб-приложения.">
+  <title>Елена · нейрокреатор</title>
+  <link rel="stylesheet" href="./site.css">
+  <script src="./carousel.js" defer></script>
+  <script src="./portrait.js" defer></script>
+  <link rel="stylesheet" href="./quiz.css">
+  <script type="module" src="./quiz.js"></script>
+</head>
+<body>
+  <header class="masthead wrap">
+    <a class="identity" href="#home"><span>Елена</span><span class="role">нейрокреатор</span></a>
+    <nav aria-label="Навигация по сайту">
+      <a href="#works">Работы</a>
+      <a href="#video">Видео</a>
+      <a href="#quiz">Тест</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </header>
+  <main id="home" class="wrap">
+    <section class="hero" aria-labelledby="headline">
+      <div class="intro">
+        <h1 id="headline">От идеи до готового визуала</h1>
+        <ul class="intro-services" aria-label="Виды работ">
+          <li>Презентации</li>
+          <li>Карточки для маркетплейсов</li>
+          <li>Нейрофотосессии и сказочные портреты</li>
+          <li>Детские иллюстрации</li>
+          <li>Видео и анимация</li>
+          <li>Именные открытки и видеооткрытки</li>
+          <li>Дашборды</li>
+          <li>Календари-планировщики и интерактивные предложения</li>
+        </ul>
+        <a href="#works" class="cta">Смотреть работы</a>
+      </div>
+      <div class="portrait">
+        <img id="hero-portrait" src="https://i.yapx.ru/eewA4.png" data-fallback-src="./assets/elena.webp"
+             alt="Елена в кремовом жакете на голубом фоне" fetchpriority="high">
+      </div>
+    </section>
+
+    <section class="work" id="works" aria-labelledby="work-heading">
+      <div class="work-head">
+        <h2 id="work-heading">Мои работы</h2>
+        <div class="controls" hidden>
+          <button type="button" aria-label="Предыдущая работа" aria-controls="work-gallery" data-step="-1">‹</button>
+          <span class="counter" aria-live="polite" aria-atomic="true"></span>
+          <button type="button" aria-label="Следующая работа" aria-controls="work-gallery" data-step="1">›</button>
+        </div>
+      </div>
+      <div id="work-gallery" class="gallery" aria-label="Галерея работ">
+        <article class="project">
+          <div class="project-copy">
+            <span class="category">Презентация</span>
+            <h3>Обзор Dreame H16 Pro Steam</h3>
+            <p>Презентация моющего пылесоса с наглядным разбором его возможностей.</p>
+          </div>
+          <div class="project-image">
+            <img src="./assets/dreame.webp" alt="Обложка презентации Dreame H16 Pro Steam" loading="lazy" decoding="async">
+          </div>
+        </article>
+        <article class="project project--tea">
+          <div class="project-copy">
+            <span class="category">Карточки для маркетплейсов</span>
+            <h3>Чай Maitre de Thé</h3>
+            <p>Две карточки для чёрного листового чая. На первой — характеристики товара, на второй — подача с чашкой чая.</p>
+          </div>
+          <div class="project-images">
+            <img src="./assets/tea-gold-fl-cover.webp" alt="Карточка «Листовой чай» с банкой Maitre de Thé и характеристиками" width="600" height="600" loading="lazy" decoding="async">
+            <img src="./assets/tea-fl-cover.webp" alt="Карточка «Время для чая» с банкой Maitre de Thé и чашкой чая" width="600" height="600" loading="lazy" decoding="async">
+          </div>
+        </article>
+        <article class="project project--fantasy">
+          <div class="project-copy">
+            <span class="category">Фэнтези-портреты</span>
+            <h3>Создам сказочный портрет по вашему фото</h3>
+            <p>Подберём образ и настроение. Здесь два примера зимних портретов.</p>
+          </div>
+          <div class="project-images">
+            <img src="./assets/winter-fantasy.webp" alt="Портрет в хрустальной короне и бордовом плаще на фоне зимнего леса" width="600" height="600" loading="lazy" decoding="async">
+            <img src="./assets/ruby-queen.webp" alt="Рубиновая королева в ледяной короне на замёрзшем озере" width="1536" height="1024" loading="lazy" decoding="async">
+          </div>
+        </article>
+        <article class="project project--portraits">
+          <div class="project-copy">
+            <span class="category">Нейрофотосессия</span>
+            <h3>Деловой и творческий портреты</h3>
+            <p>Деловой портрет в светлом офисе и два портрета с питомцами в классических интерьерах.</p>
+          </div>
+          <div class="project-images">
+            <img src="./assets/business-portrait.webp" alt="Елена в терракотовом жакете за рабочим столом рядом с букетом пионов"
+                 width="843" height="1264" loading="lazy" decoding="async">
+            <img src="./assets/portrait-with-corgi.webp" alt="Елена в бордовом бархатном платье сидит в кресле рядом с корги"
+                 width="1086" height="1448" loading="lazy" decoding="async">
+            <img src="./assets/portrait-by-fireplace.webp" alt="Женщина в зелёном бархатном платье держит собаку на коленях у камина"
+                 width="896" height="1193" loading="lazy" decoding="async">
+          </div>
+        </article>
+        <article class="project project--postcards">
+          <div class="project-copy">
+            <span class="category">Именные открытки</span>
+            <h3>Создам поздравительную открытку на день рождения или любой праздник</h3>
+            <p>Подберём оформление, имя и пожелания для вашего повода. Нажмите на открытку, чтобы рассмотреть её в полном размере.</p>
+          </div>
+          <div class="project-images">
+            <a href="./assets/birthday-roses.webp" target="_blank" rel="noopener" aria-label="Открыть открытку с букетом, конфетами и календарём в полном размере">
+              <img src="./assets/birthday-roses.webp" alt="Именная открытка с букетом, конфетами и календарём" width="1476" height="945" loading="lazy" decoding="async">
+            </a>
+            <a href="./assets/birthday-classic.jpg" target="_blank" rel="noopener" aria-label="Открыть открытку с красными розами в полном размере">
+              <img src="./assets/birthday-classic.jpg" alt="Поздравительная открытка с красными розами в фарфоровой вазе" width="1168" height="784" loading="lazy" decoding="async">
+            </a>
+          </div>
+        </article>
+        <article class="project">
+          <div class="project-copy">
+            <span class="category">Нейроиллюстрация</span>
+            <h3>Юный космонавт</h3>
+            <p>Мультяшный портрет юного космонавта на Луне с Землёй на заднем плане.</p>
+          </div>
+          <div class="project-image">
+            <img src="./assets/young-astronaut.webp" alt="Мальчик в скафандре машет рукой, стоя на Луне"
+                 width="800" height="800" loading="lazy" decoding="async">
+          </div>
+        </article>
+        <article class="project">
+          <div class="project-copy">
+            <span class="category">Нейроиллюстрация</span>
+            <h3>Юный гонщик</h3>
+            <p>Мультяшная иллюстрация с мальчиком в гоночном костюме и красной машиной на треке.</p>
+          </div>
+          <div class="project-image">
+            <img src="./assets/young-racer.webp" alt="Мальчик со шлемом стоит рядом с красной гоночной машиной"
+                 width="1664" height="928" loading="lazy" decoding="async">
+          </div>
+        </article>
+        <article class="project">
+          <div class="project-copy">
+            <span class="category">Анимация</span>
+            <h3 id="astronaut-title">Космонавт на Луне</h3>
+            <p>Космическая зарисовка: астронавт идёт по лунной поверхности к ракете.</p>
+          </div>
+          <div class="project-image">
+            <video controls playsinline preload="none" aria-labelledby="astronaut-title"
+                   width="1280" height="720" poster="./assets/astronaut-animation.webp"
+                   src="./assets/astronaut-animation.mp4"></video>
+          </div>
+        </article>
+        <article class="project">
+          <div class="project-copy">
+            <span class="category">Анимация</span>
+            <h3 id="dragon-title">Мальчик и дракончик</h3>
+            <p>Сказочный ролик о мальчике и маленьком драконе в лесу, полном светлячков.</p>
+          </div>
+          <div class="project-image">
+            <video controls playsinline preload="none" aria-labelledby="dragon-title"
+                   width="1280" height="720" poster="./assets/dragon-animation.webp"
+                   src="./assets/dragon-animation.mp4"></video>
+          </div>
+        </article>
+        <article class="project">
+          <div class="project-copy">
+            <span class="category">Дашборды</span>
+            <h3>Займы и график погашения</h3>
+            <p>Платежи, проценты и остаток долга по трём объектам. Пример с условными данными.</p>
+            <p><a href="./loans-dashboard.html">Открыть дашборд</a></p>
+          </div>
+          <div class="project-image">
+            <img src="./assets/loans-dashboard.webp" alt="Графики годовых платежей и остатка долга"
+                 width="1200" height="540" loading="lazy" decoding="async">
+          </div>
+        </article>
+        <article class="project">
+          <div class="project-copy">
+            <span class="category">Веб-приложения</span>
+            <h3>Календарь-планировщик</h3>
+            <p>Недельный планировщик задач с бухгалтерскими сроками и отдельным списком просроченных дел.</p>
+            <p><a href="https://buhgalterskiy-planirovshchik-2027.observantspoon16.chatgpt.site">Открыть календарь-планировщик</a></p>
+          </div>
+          <div class="project-image">
+            <img src="./assets/calendar-planner.jpg" alt="Недельный календарь с колонками по дням и разделом просроченных задач"
+                 width="1200" height="750" loading="lazy" decoding="async">
+          </div>
+        </article>
+        <article class="project">
+          <div class="project-copy">
+            <span class="category">Веб-приложения</span>
+            <h3>Интерактивное коммерческое предложение</h3>
+            <p>Интерактивный расчёт обслуживания принтеров и МФУ. Клиент выбирает услуги и объём и сразу видит стоимость за месяц со скидкой.</p>
+            <p><a href="https://korotron-kommercheskoe-predlozhenie.observantspoon16.chatgpt.site">Открыть предложение</a></p>
+          </div>
+          <div class="project-image project-image--proposal">
+            <img src="./assets/korotron-proposal.jpg" alt="Коммерческое предложение с выбором услуг и расчётом стоимости за месяц"
+                 width="1200" height="750" loading="lazy" decoding="async">
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="video-feature" id="video" aria-labelledby="video-heading">
+      <div class="video-intro">
+        <h2 id="video-heading">Именная новогодняя видеооткрытка</h2>
+        <p>Зимняя сказка с именным поздравлением. При заказе можно выбрать имя получателя и музыку.</p>
+      </div>
+      <iframe class="video-player" src="https://kinescope.io/embed/48B5949N2phPQUSAoqLvXx?autoplay=0&amp;muted=0&amp;playsinline=1"
+              title="Новогодняя открытка «С Новым годом, Анна!»"
+              width="1280" height="720" loading="lazy"
+              allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe>
+      <a class="video-link" href="https://kinescope.io/48B5949N2phPQUSAoqLvXx">Открыть видео в Kinescope</a>
+    </section>
+    <section class="quiz-section" id="quiz" aria-labelledby="quiz-title">
+      <header class="quiz-header">
+        <h2 id="quiz-title">Новогодний тест о нейросетях</h2>
+        <p>Проверьте, как хорошо вы знаете нейросети. После каждого ответа будет короткое пояснение.</p>
+        <img class="quiz-header-art" src="./assets/quiz-winter.webp" width="720" height="480"
+             alt="" aria-hidden="true" decoding="async">
+      </header>
+      <div class="quiz-panel">
+        <div data-quiz-intro>
+          <p>10 вопросов. Чтобы пройти тест, нужно ответить верно хотя бы на 5.</p>
+          <p class="quiz-deadline">Тест открыт до <time datetime="2027-02-28">28-02-2027</time> включительно.</p>
+          <button type="button" class="quiz-primary" data-quiz-start disabled>Начать тест</button>
+          <noscript><p>Для прохождения теста включите JavaScript в браузере.</p></noscript>
+        </div>
+        <div data-quiz-question hidden>
+          <div class="quiz-question-heading">
+            <div class="quiz-progress">
+              <span data-quiz-count></span>
+              <progress data-quiz-progress aria-label="Прогресс теста"></progress>
+            </div>
+            <h3 data-quiz-prompt tabindex="-1"></h3>
+            <img class="quiz-winter-art" src="./assets/quiz-winter.webp" width="720" height="480" alt="" aria-hidden="true" decoding="async">
+          </div>
+          <div class="quiz-options" data-quiz-options></div>
+          <p class="quiz-feedback" data-quiz-feedback role="status"></p>
+          <button type="button" class="quiz-primary" data-quiz-next disabled>Следующий вопрос</button>
+        </div>
+        <div data-quiz-results hidden>
+          <h3 data-quiz-outcome tabindex="-1"></h3>
+          <p class="quiz-score" data-quiz-score></p>
+          <p data-quiz-summary></p>
+          <div class="quiz-prize" data-quiz-prize hidden>
+            <h4>Новогодняя открытка за участие</h4>
+            <img class="quiz-prize-image" src="./assets/novogodnyaya-ai-otkrytka.png"
+                 alt="Новогодняя открытка с еловыми ветками, шарами и поздравлением"
+                 aria-describedby="quiz-prize-greeting" width="1200" height="800" loading="lazy">
+            <p data-quiz-greeting id="quiz-prize-greeting" hidden></p>
+            <div class="quiz-actions">
+              <a class="quiz-secondary quiz-download" href="./assets/novogodnyaya-ai-otkrytka.png" download>Скачать открытку (PNG)</a>
+              <button type="button" class="quiz-secondary" data-quiz-copy>Скопировать поздравление</button>
+            </div>
+            <p data-quiz-notice role="status"></p>
+          </div>
+          <details class="quiz-review">
+            <summary>Разбор ответов</summary>
+            <ol data-quiz-review></ol>
+          </details>
+          <button type="button" class="quiz-primary" data-quiz-restart>Пройти заново</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="contacts" id="contacts" aria-labelledby="contacts-heading">
+      <h2 id="contacts-heading">Обсудить заказ</h2>
+      <p>Напишите, что хотите создать и к какой дате. Если есть фото или примеры, приложите их в чате.</p>
+      <div class="contact-links">
+        <a class="cta" href="https://t.me/m/22q-OeWpNDgy">Написать в Telegram</a>
+        <a class="cta" href="https://wa.me/79123147590">Написать в WhatsApp</a>
+        <a class="cta" href="https://max.ru/u/f9LHodD0cOJzIyVolEA8nnoH6DEC3t5K8WepO6zDbSTrnsvQLhqBvvaMbWs">Написать в МАХ</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
